@@ -23,7 +23,7 @@ I'm a junior at Colorado State University in Fort Collins, majoring in Computer 
 
 ## Tools I use
 
-Java, Python, PowerShell, JavaScript, SQL (SQLite), Linux command line, SSH, vi, Windows Server, Azure lab VMs, Git and GitHub, IntelliJ IDEA, Eclipse
+Java, Python (basic), PowerShell, Linux command line, SSH, vi, Windows Server, Azure lab VMs, Git and GitHub, IntelliJ IDEA, Eclipse
 
 I also speak Spanish (advanced), and I've worked for the City of Boulder in youth programs since 2022.
 
