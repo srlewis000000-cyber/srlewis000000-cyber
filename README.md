@@ -9,7 +9,7 @@ I'm a junior at Colorado State University in Fort Collins, majoring in Computer 
 
 ## Projects
 
-- [java-text-rpg](https://github.com/srlewis000000-cyber/java-text-rpg): a text-based RPG character creator in Java from my CIS 240 class. It keeps asking until you give valid input and catches bad entries with try/catch.
+- [java-text-rpg](https://github.com/srlewis000000-cyber/java-text-rpg): a turn-based text RPG in Java with an abstract character class, Hero and Enemy subclasses, leveling, an inventory and combat. It started as my CIS 240 project.
 - [cis350-lab-notes](https://github.com/srlewis000000-cyber/cis350-lab-notes): the notes I keep while working through CIS 350 labs on Linux, PowerShell and Azure.
 
 ## Tools I use
